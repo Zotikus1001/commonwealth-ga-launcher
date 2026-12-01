@@ -11,12 +11,12 @@
 
 - name: "PvE Friday Raids"
   day: "Friday"
-  time: "18:00"
+  time: "17:00"
   description: "Team up with the community for PvE raids."
 
 - name: "PvP Challenge Night"
   day: "Saturday"
-  time: "17:00"
+  time: "18:00"
   description: "A more competitive night: join voice chat to coordinate teamwork for Challenge matches, with Mercenary PvP when enough players attend."
 
 - name: "PvP Merc Fun"
